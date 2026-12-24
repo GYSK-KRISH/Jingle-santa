@@ -87,4 +87,38 @@ for (let i = 0; i < 50; i++) {
 }
 
 
+const FORM = document.getElementById("MESSAGE-FORM");
 
+FORM.addEventListener("submit", async function(event) {
+
+    event.preventDefault();
+
+    const NAME = document.getElementById("MESSAGE-NAME").value;
+    const MESSAGE = document.getElementById("MESSAGE-TEXT").value;
+    const STATUS = document.getElementById("MESSAGE-STATUS");
+
+    if (NAME.trim() === "" || MESSAGE.trim() === "") {
+        STATUS.textContent = "Please fill both boxes!";
+        return;
+    }
+
+    const RESPONSE = await fetch("/send-message", {
+        method: "POST",
+        headers: {
+            "Content-Type": "application/json"
+        },
+        body: JSON.stringify({
+            name: NAME,
+            message: MESSAGE
+        })
+    });
+
+    const RESULT = await RESPONSE.json();
+
+    STATUS.textContent = RESULT.message;
+
+    if (RESPONSE.ok) {
+        FORM.reset();
+    }
+
+});
