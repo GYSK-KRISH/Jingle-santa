@@ -6,7 +6,7 @@
 [![alt text](<assets/Jingle Santa.jpg>)(https://hackclub.enterprise.slack.com/archives/C0D004HEG7Q)]
 >
 ```
-BULIT IN : Python
+BULIT IN : HTML, CSS AND PYTHON
 HOST AT : Hack Club Nest
 MADE FOR : SLACK
 ```
