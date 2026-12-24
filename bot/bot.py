@@ -87,7 +87,7 @@ def on_message(event , say):
         )
         app.client.chat_postMessage(
             channel=user,
-            text="YOU CAN DM ME NOW :cat-heart:  WEBSITE LINK :   "
+            text="YOU CAN DM ME NOW :cat-heart:  WEBSITE LINK : https://jingle-santa.gysk-krish.hackclub.app   "
         )
 
 
