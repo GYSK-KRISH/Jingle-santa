@@ -1,0 +1,160 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #000 url("assets/background.jpg") center/cover fixed;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    padding: 25px;
+    text-align: center;
+}
+
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 20px;
+}
+
+
+.WELCOME {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 40px;
+}
+
+.WELCOME-TEXT {
+    max-width: 500px;
+}
+
+.HEADING {
+    color: #ffd166;
+    margin-bottom: 20px;
+}
+.WELCOME h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.WELCOME h1 span {
+    color: #e63946;
+}
+.DESCRIPTION {
+    margin-bottom: 25px;
+}
+
+.SANTA img {
+    width: 500px;
+    max-width: 100%;
+}
+
+#BUTTON, #BACK-BUTTON {
+    padding: 15px 25px;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+
+#BUTTON {
+    background: #921010;
+}
+
+.TREE, .ABOUT {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.TREE-AREA {
+    position: relative;
+    width: 350px;
+    max-width: 100%;
+    margin: 30px auto;
+    cursor: crosshair;
+}
+
+.CHRISTMAS-TREE {
+    width: 100%;
+}
+
+#DECORATION-AREA {
+    position: absolute;
+    inset: 0;
+}
+
+.PLACED-DECORATION {
+    position: absolute;
+    width: 35px;
+    height: 35px;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+}
+
+.DECORATION-BUTTONS {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 25px;
+}
+
+.DECORATION-BUTTON {
+    background: #0e058f;
+    color: white;
+    border: 1px solid #d4af37;
+    border-radius: 10px;
+    padding: 12px;
+    cursor: pointer;
+}
+
+.DECORATION-BUTTON img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+}
+
+.DECORATION-BUTTON span {
+    display: block;
+    margin-top: 8px;
+}
+
+#BACK-BUTTON {
+    background: #014d1e;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #9bd303;
+}
+
+#SNOW {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 10;
+}
+.SNOW-PARTICLE {
+    position: absolute;
+    top: -10px;
+    background: white;
+    border-radius: 50%;
+    animation: FALL 8s linear infinite;
+}
+
+@keyframes FALL {
+    to {
+        transform: translateY(105vh);
+    }
+}

@@ -1,15 +1,131 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
+
 <head>
-    <title>Jingle Santa</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Jingle Santa </title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
+
 <body>
-    <h1>Welcome to JINGLE SANTA website</h1>
 
-    <p>JINGLE SANTA</p>
+    
+    <div id="SNOW"></div>
 
+    <header>
+
+        <nav>
+            <a href="#HOME">HOME</a>
+            <a href="#ABOUT">ABOUT</a>
+            <a href="https://github.com/GYSK-KRISH" target="_blank">GITHUB</a>
+            <a href="#SLACK">SLACK</a>
+
+        </nav>
+
+    </header>
+
+    <section id="HOME" class="WELCOME">
+
+        <div class="WELCOME-TEXT">
+            
+            <p class="HEADING"> CHRISTMAS IS HERE </p>
+
+            <h1>
+                WELCOME TO 
+                <span>JINGLE SANTA</span>
+            </h1>
+
+            <p class="DESCRIPTION">
+                LITTLE MAGIC AND LOT OF FUN
+            </p>
+
+            <button id="BUTTON">
+                LETS START 
+            </button>
+        </div>
+
+        <div class="SANTA">
+            <img src="{{ url_for('static', filename='assets/santa.png') }}"
+                alt="Jingle Santa">
+        </div>
+
+    </section>
+
+    <section id="TREE" class="TREE">
+
+    <h1>LETS DECORATE YOUR CHRISTMAS TREE</h1>
+
+    <p>CHOOSE YOUR DECORARION </p>
+
+    <div class="TREE-AREA">
+
+        <img src="{{ url_for('static', filename='assets/tree.png') }}"
+            alt="Christmas Tree"
+            class="CHRISTMAS-TREE">
+
+        <div id="DECORATION-AREA"></div>
+    </div>
+
+    <h2>CHOOSE YOUR DECORARION</h2>
+
+    <div class="DECORATION-BUTTONS">
+
+        <button class="DECORATION-BUTTON" data-decoration="star">
+            <img src="{{ url_for('static', filename='assets/star.png') }}" alt="Star">
+            <span>Star</span>
+        </button>
+
+        <button class="DECORATION-BUTTON" data-decoration="ball">
+            <img src="{{ url_for('static', filename='assets/ornaments.png') }}" alt="Christmas Bell">
+            <span>Ball</span>
+        </button>
+
+        <button class="DECORATION-BUTTON" data-decoration="bell">
+            <img src="{{ url_for('static', filename='assets/bells.png') }}" alt="Bell">
+            <span>Bell</span>
+        </button>
+
+        <button class="DECORATION-BUTTON" data-decoration="gift">
+            <img src="{{ url_for('static', filename='assets/gifts.png') }}" alt="Gift">
+            <span>Gift</span>
+        </button>
+
+        <button class="DECORATION-BUTTON" data-decoration="snowflake">
+            <img src="{{ url_for('static', filename='assets/snowflake.png') }}" alt="Snowflake">
+            <span>Snowflake</span>
+        </button>
+    </div>
+
+    <button id="BACK-BUTTON">BACK TO WELCOME</button>
+    </section>
+
+
+    <section id="ABOUT" class="ABOUT">
+
+        <h2>About Jingle Santa</h2>
+
+        <p>
+            JINGLE SANTA
+            MADE WITH  ❤️  GYSK-KRISH
+            FOR HACKCLUB 
+            ABVENT 
+
+        </p>
+
+    </section>
+
+
+    <footer>
+
+        <p>MADE WITH  ❤️  GYSK-KRISH</p>
+
+    </footer>
+
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
 
 </body>
 </html>
-
-    
