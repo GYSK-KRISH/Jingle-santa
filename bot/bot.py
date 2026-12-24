@@ -42,16 +42,16 @@ def on_message(event , say):
     for uid in ID:
         if f"<@{uid}>" in text:
             say(
-                text=F"HEY <@{uid}> THANK YOU :cat-heart: FOR PINING ME  I WILL BEE BACK SOON  :christmas-cat:",
+                text=f"HEY <@{uid}> THANK YOU :cat-heart: FOR PINING ME I WILL BEE BACK SOON :christmas-cat:",
                 thread_ts=thread
             )
 
-        app.client.reactions_add(
+            app.client.reactions_add(
                 channel=event.get("channel"),
                 timestamp=event.get("ts"),
                 name="advent-snowman"
-        )
-        return
+            )
+            return
 
     #GREETING
     if clean_text in GREETING_WORDS:
