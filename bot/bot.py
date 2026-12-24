@@ -33,17 +33,18 @@ def on_message(event , say):
     if event.get("bot_id") or event.get("subtype"):
         return
 
-    clean_text = re.sub(r"[^\w\s]", " ", text.lower()).strip()
     text = event.get("text", "")
+    clean_text = re.sub(r"[^\w\s]", " ", text.lower()).strip()
     thread = event.get("thread_ts") or event.get("ts")
     user = event.get("user")
 
     #MENTION 
-    if any(f"<@{uid}>" in text for uid in ID):
-        say(
-            text=F"HEY <@{uid}> THANK YOU :cat-heart: FOR PINING ME  I WILL BEE BACK SOON  :christmas-cat:",
-            thread_ts=thread
-        )
+    for uid in ID:
+        if f"<@{uid}>" in text:
+            say(
+                text=F"HEY <@{uid}> THANK YOU :cat-heart: FOR PINING ME  I WILL BEE BACK SOON  :christmas-cat:",
+                thread_ts=thread
+            )
 
         app.client.reactions_add(
                 channel=event.get("channel"),
@@ -83,6 +84,10 @@ def on_message(event , say):
             event.get("channel"),
             event.get("ts"),
             DM_REACTION
+        )
+        app.client.chat_postMessage(
+            channel=user,
+            text="YOU CAN DM ME NOW :cat-heart:  WEBSITE LINK :   "
         )
 
 

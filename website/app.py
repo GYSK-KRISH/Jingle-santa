@@ -6,6 +6,8 @@ from flask import jsonify
 from dotenv import load_dotenv
 from slack_sdk import WebClient
 
+load_dotenv()
+
 app = Flask(__name__)
 
 @app.route("/")
